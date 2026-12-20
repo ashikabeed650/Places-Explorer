@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PLACE EXPLORER</title>
+<style>
+    body{
+        font-family: Arial;
+        
+    }
+    button{
+        padding:10px;
+        margin:10px;
+        background-color:red;
+        cursor:pointer;
+
+    }
+</style>c
+</head>
+<body>
+<h1>Places Explorer</h1>
+<p>Explore your city</p>
+<h2>Select your city</h2>
+<button onclick="window.location.href='narasaraopet.html'">Narasaropet</button>
+<button onclick="window.location.href='guntur.html'">Guntur</button>
+<div id="result">
+    Select city
+</div>
+<script>
+    function showCity(city){
+        let result=document.getElementById("result");
+        if (city=="narasaraopet"){
+            result.innerHTML=`
+            <div>
+            <h2>Narasaraopet</h2>
+            <h3>Major Landmarks</h3>
+            <button onclick="showLandmark('clocktower')">Clock Tower</button>
+            <button onclick="showLandmark('prakashnagar')">Prakash Nagar</button>
+            <button onclick="showLandmark('barampet')">Barampet</button>
+            </div>`;
+
+        }
+        else if(city=="guntur"){
+            result.innerHTML=`
+            <div>
+            <h2>Guntur</h2>
+            <h3>Major Landmarks</h3>
+            <button>Sangadigunta</button>
+            <button>BusStand</button>
+            <button>Kothapet</button>
+            <button>Arundelpet</button>
+            <button>Brodipet</button>
+            <button>Lakshmipuram</button>
+            </div>`;
+        }
+    }
+    function showLandmark(landmark){
+        let result=document.getElementById("result");
+        if (landmark=="clocktower"){
+            result.innerHTML=`
+            <div>
+            <h2>Clock Tower</h2>
+            <p>Clock Tower is one of the major landmark in Narasaraopet.Many services are provided there</p>
+            </div>`;
+        }
+        else if(landmark=="prakashnagar"){
+            result.innerHTML=`
+            <div>
+            <h2>Prakash Nagar</h2>
+            <p>Prakash Nagar is a bustling area in Narasaraopet, famous for its shopping and local markets.</p>
+            </div>`;
+        }
+        else if(landmark=="barampet"){
+            result.innerHTML=`
+            <div>
+            <h2>Barampet</h2>
+            <p>Barampet is a popular locality in Narasaraopet, known for its residential areas and community spaces.</p>
+            </div>`;
+        }
+    }
+
+</script>
+
+</div>
+</body>
+</html>
